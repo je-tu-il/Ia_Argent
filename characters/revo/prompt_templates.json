@@ -1,0 +1,10 @@
+{
+  "base_positive": "raw 35mm photo of REVO, a 32yo European man, bleached blonde short spiky messy hair, thin neat mustache, wearing Oakley Juliet sunglasses with reflective red lenses, athletic build, double silver chain necklace, silver watch and rings, wearing a burgundy oversized t-shirt with yellow REVO text, black baggy cargo pants, white Nike Air Force 1 sneakers, natural authentic skin texture, visible skin pores, natural imperfections, cinematic street lighting, candid shot, highly detailed, photorealistic, 8k resolution, shot on Fujifilm Superia",
+  "negative_prompt": "cartoon, 3d render, illustration, smooth plastic skin, airbrushed, doll-like, deformed eyes, extra limbs, bad anatomy, blurry, bad hands, fake reflection, feminine, teenager, clean shaved",
+  "scenarios": {
+    "street_candid": "raw 35mm candid street photo of REVO walking down a gritty Tokyo back alley with neon signs in background, natural daylight, looking slightly away from camera, confident stance",
+    "golden_hour_rooftop": "raw 35mm portrait of REVO standing on an industrial concrete rooftop during golden hour sunset, warm rim lighting on bleached blonde hair, wearing signature red Oakley sunglasses",
+    "coffee_shop": "candid aesthetic cafe shot of REVO sitting outside a brutalist coffee shop, holding an espresso cup, stainless steel wristwatch visible, soft diffused daylight",
+    "night_drive": "analog photograph of REVO leaning against a classic 90s sports car at an urban gas station under halogen lights, reflections on red Oakley lenses, atmospheric night aesthetic"
+  }
+}

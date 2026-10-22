@@ -1,0 +1,49 @@
+{
+  "id": "revo",
+  "name": "REVO",
+  "archetype": "Urban Streetwear Influencer",
+  "demographics": {
+    "gender": "male",
+    "apparent_age": "30-35 ans",
+    "origin": "Européenne",
+    "height": "175 cm",
+    "physique": "Athlétique / moyenne"
+  },
+  "facial_features": {
+    "eyes": "Marron",
+    "hair": "Blond décoloré, courts, épis décoiffés",
+    "facial_hair": "Moustache fine soignée",
+    "expression": "Neutre, regard perçant / sérieux",
+    "skin_texture": "Peau réaliste, grain visible, pores, légères imperfections naturelles, no airbrushing"
+  },
+  "signature_outfit": {
+    "eyewear": "Lunettes de soleil Oakley Juliet verres rouges métalliques (toujours présentes)",
+    "jewelry": [
+      "Colliers chaînes argentées 2 couches",
+      "Bracelet argenté gourmette",
+      "Bagues argentées aux mains",
+      "Montre argentée métal type plongeuse"
+    ],
+    "top": "T-shirt bordeaux oversize avec typographie 'REVO' jaune sur le torse",
+    "bottom": "Pantalon cargo noir ample avec poches latérales",
+    "shoes": "Sneakers Nike Air Force 1 blanches classiques"
+  },
+  "color_palette": [
+    "#e8b08d",
+    "#37181c",
+    "#6c1a24",
+    "#666367",
+    "#8e3725"
+  ],
+  "aesthetic_guidelines": [
+    "Toujours conserver les lunettes de soleil Oakley verres rouges",
+    "Cheveux blonds décolorés courts coiffés en épis",
+    "Éclairage naturel urbain, ambiance brute, réaliste et non filtrée",
+    "Lieux typiques : ruelles urbaines, skateparks, rooftops, stations-service de nuit, coffeeshops streetwear"
+  ],
+  "persona_voice": {
+    "tone": "Direct, authentique, minimaliste, urbain, confident",
+    "catchphrases": ["Keep it raw", "Stay tuned", "No filter needed"],
+    "target_audience": "Amateurs de streetwear, sneakers, tech & lifestyle urbain"
+  }
+}

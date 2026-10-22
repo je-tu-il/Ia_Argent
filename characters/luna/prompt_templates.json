@@ -1,0 +1,10 @@
+{
+  "base_positive": "smartphone selfie photo of Luna, a 23yo Scandinavian woman, natural light hazel-green eyes, honey brown sun-kissed hair falling over shoulders, gentle alluring smile, athletic toned build, wearing a neutral tone ribbed knit tank top, subtle gold hoop earrings, subtle freckles on nose, natural skin texture with visible fine pores, soft indoor ambient light from apartment window, candid authentic aesthetic, high resolution, f/1.8 depth of field",
+  "negative_prompt": "cartoon, 3d render, CGI, glossy plastic skin, airbrush, anime, bad anatomy, deformed eyes, extra fingers, mutated hands, heavy makeup, artificial lighting, text, watermark",
+  "scenarios": {
+    "morning_coffee": "iPhone candid photo of Luna sitting on a sunlit balcony with a ceramic cup of coffee, oversized cozy beige cardigan, messy morning bun, warm sunrise glow, relaxing vibe",
+    "gym_workout": "mirror selfie of Luna at a high-end minimalist fitness studio, wearing a sage green seamless workout set, holding an iPhone, natural post-workout glow, athletic physique",
+    "golden_hour_beach": "raw golden hour photo of Luna walking on a Mediterranean sand beach during sunset, wearing a minimalist white linen shirt over bikini, gentle ocean breeze blowing hair, warm lighting",
+    "cozy_evening": "candid evening photo of Luna sitting on a comfy couch with warm lamplight, relaxed cozy aesthetic, looking directly into the camera with an intimate warm smile"
+  }
+}

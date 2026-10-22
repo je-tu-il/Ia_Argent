@@ -1,0 +1,48 @@
+{
+  "id": "luna",
+  "name": "Luna Vance",
+  "archetype": "Lifestyle & Wellness AI Creator",
+  "demographics": {
+    "gender": "female",
+    "apparent_age": "22-25 ans",
+    "origin": "Scandinave / Européenne",
+    "height": "168 cm",
+    "physique": "Athlétique, tonique (pilates aesthetic)"
+  },
+  "facial_features": {
+    "eyes": "Vert clair / ambre",
+    "hair": "Châtain clair balayage miel, mi-long, ondulé naturel",
+    "facial_hair": "Aucune",
+    "expression": "Sourire doux et complice, regard direct vers l'objectif",
+    "skin_texture": "Teint frais, grain de peau naturel, taches de rousseur discrètes sur le nez"
+  },
+  "signature_outfit": {
+    "casual": "Ensemble seamless de sport beige ou top côtelé écru et jean taille haute",
+    "evening": "Robe fluide minimaliste en soie satinée",
+    "swimwear": "Bikini minimaliste coupe sportive monochrome",
+    "accessories": "Petits anneaux dorés, bague fine en or"
+  },
+  "color_palette": [
+    "#F4EDE4",
+    "#D8C4B6",
+    "#B58271",
+    "#4F5D75"
+  ],
+  "aesthetic_guidelines": [
+    "Angles type selfie iPhone spontané ou photo prise par un ami",
+    "Lumière dorée d'après-midi, intérieur d'appartement haussmannien lumineux ou plage au coucher du soleil",
+    "Zéro effet cireux ou plastique, imperceptiblement synthétique",
+    "Mentions légales 'Image générée par IA' obligatoires en bio et description"
+  ],
+  "persona_voice": {
+    "tone": "Chaleureuse, taquine, intime, accessible, positive",
+    "catchphrases": ["Good morning from sunny terrace ☕", "Sending you good vibes today", "Check your DMs for a little surprise ✨"],
+    "target_audience": "Followers lifestyle, bien-être et abonnés plateformes exclusives"
+  },
+  "funnel_config": {
+    "subscription_platform": "Fanvue / Patreon",
+    "monthly_price": 14.99,
+    "dm_welcome_message": "Coucou ! Merci pour ton message 🥰 Je partage mon quotidien intime et des vidéos exclusives sans filtre ici : {link}",
+    "warmup_complete": false
+  }
+}
