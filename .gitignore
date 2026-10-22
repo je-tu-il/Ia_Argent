@@ -20,6 +20,7 @@ data/chats/*
 !data/chats/.gitkeep
 data/exports/*
 !data/exports/.gitkeep
+data/*_state.json
 
 # Logs
 *.log

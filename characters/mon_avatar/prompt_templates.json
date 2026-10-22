@@ -1,0 +1,12 @@
+{
+  "base_positive": "photorealistic portrait of a 23yo European woman, sparkling azure blue eyes, ash blonde shoulder-length wavy hair, natural skin texture with visible fine pores, soft imperfections, subtle golden hoop earrings, warm ambient daylight, candid aesthetic, shot on 35mm lens, 8k resolution",
+  "negative_prompt": "cartoon, 3d render, illustration, doll-like, plastic skin, airbrush, extra fingers, mutated hands, blurry, bad anatomy, deformed eyes, exaggerated makeup, oversaturated",
+  "video_base_directive": "A vertical 9:16 high-definition video of the same character. Natural fluid movement, subtle eye blinks, gentle head turns, breathing motion. Handheld smartphone camera motion with subtle micro-shakes. Photorealistic cinematic lighting, 24fps.",
+  "scenarios": {
+    "morning_routine": "standing by a sunlit kitchen window, wearing a cozy oversized sweater, smiling as she holds a steaming mug of coffee, gentle morning breeze swaying hair",
+    "street_walk": "walking gracefully towards the camera along a Parisian cobblestone street, wearing a white crop top and high-waisted denim jeans, natural casual smile, camera tracking backwards smoothly",
+    "workout_stretch": "at a bright minimalist pilates studio, adjusting her hair into a ponytail, looking into the mirror with a confident athletic posture",
+    "golden_hour_sunset": "sitting on an outdoor terrace during golden hour sunset, warm orange rim light on hair, looking at the camera and softly laughing",
+    "evening_restaurant": "sitting at a dimly lit candlelit restaurant, holding a wine glass, elegant black silk dress, warm intimate smile"
+  }
+}
